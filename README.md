@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Finance Data Processing and Access Control
 
 A comprehensive backend API built with Node.js, Express, and MongoDB for managing finance records with role-based access control, analytics, and user management. Includes a React dashboard for visualization.
@@ -116,8 +115,7 @@ backend/
 - **Input Validation**: Comprehensive validation for all endpoints
 - **CORS Protection**: Configured CORS policies
 - **Helmet Security**: Security headers for production
-- **Rate Limiting**: (Recommended to add for production)
 
-=======
-# Finance-Data-Processing-and-Access-Control-Backend
->>>>>>> 224525519647f8ed842c7b5f3f825e205d171f64
+
+
+
